@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPOSITORY/main/path-to-your-logo.png" alt="Equinox Studios Logo" width="100%">
+  <img src="https://github.com/Equinox-creates/EQN-Publick-Assets/blob/main/EQN%20WallPepper%201%20img%20Type%20_1.png" alt="Equinox Studios Logo" width="100%">
 </p>
 
 # Get All the Best Quality Assets For Free!
