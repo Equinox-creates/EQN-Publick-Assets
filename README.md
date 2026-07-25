@@ -10,5 +10,5 @@
 
 ## 🚀 Download Your Wanted Asset Now!
 
-Head over to the official **[Releases Page](https://github.com/Equinox-creates/EQN-Publick-Assets/releases)** to browse and download your desired assets for free!
+Head over to the official **[Releases Page](https://github.com/Equinox-creates/EQN-Publick-Assets/releases)** to browse and download your desired assets for free !
 
